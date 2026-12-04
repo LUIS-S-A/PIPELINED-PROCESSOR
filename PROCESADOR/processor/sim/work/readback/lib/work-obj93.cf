@@ -1,0 +1,49 @@
+v 4
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/sim/work/readback/moduloMemoriaCollatz.vhd" "eae747a60283d5e0dc4e0dd03f2aa33b8878edf4" "20261026225226.663":
+  entity modulomemoriacollatz at 1( 0) + 0 on 69;
+  architecture rom of modulomemoriacollatz at 5( 196) + 0 on 70;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/src/sumadorpc.vhd" "84eb63e6785cc4e4ecf08609e8501c2bc3a11f2f" "20261026225226.656":
+  entity sumadorpc at 1( 0) + 0 on 65;
+  architecture combinacional of sumadorpc at 12( 264) + 0 on 66;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/src/mux5.vhd" "2ca93827c372b45ebce870bb8b43890319d3d41d" "20261026225226.651":
+  entity mux5 at 1( 0) + 0 on 61;
+  architecture combinacional of mux5 at 12( 228) + 0 on 62;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/src/contadorprograma.vhd" "6c818d0d5ab8a2ca45ca6a5a1f5b7ba6427fc1fd" "20261026225226.646":
+  entity contadorprograma at 1( 0) + 0 on 57;
+  architecture secuencial of contadorprograma at 12( 272) + 0 on 58;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/src/concatenador.vhd" "31ebcb8000704244556d9389a25c1b87f1697cc9" "20261026225226.641":
+  entity concatenador at 1( 0) + 0 on 53;
+  architecture combinacional of concatenador at 18( 309) + 0 on 54;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/src/memoriadatos.vhd" "b0789a58471324043653c087c9f7785a1202b1a0" "20261026225226.635":
+  entity memoriadatos at 1( 0) + 0 on 49;
+  architecture memoria of memoriadatos at 15( 383) + 0 on 50;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/src/bancoderegistros.vhd" "5982394c8af618a673721612b31200dd1a2ddb74" "20261026225226.628":
+  entity bancoderegistros at 1( 0) + 0 on 45;
+  architecture bancoderegistros of bancoderegistros at 18( 487) + 0 on 46;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/src/alu.vhd" "1f937ad1a470d817b101148a2e6383a0e1729f5f" "20261026225226.625":
+  entity alu at 1( 0) + 0 on 43;
+  architecture combinacional of alu at 15( 356) + 0 on 44;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/src/control.vhd" "26cb16544ae8a7c9c2cfacaa9dfe98e1a3c726f2" "20261026225226.631":
+  entity control at 1( 0) + 0 on 47;
+  architecture combinacional of control at 23( 654) + 0 on 48;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/src/mux32.vhd" "7bd5a9d281743fe8bdc47980e2c9a62640e3414b" "20261026225226.638":
+  entity mux32 at 1( 0) + 0 on 51;
+  architecture combinacional of mux32 at 12( 232) + 0 on 52;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/src/signExtension.vhd" "7f3dd31f1b134d11605f5f31b106faa6c064d9d4" "20261026225226.643":
+  entity signextension at 1( 0) + 0 on 55;
+  architecture behavioral of signextension at 14( 208) + 0 on 56;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/src/generadorinmediato.vhd" "cb177f1b5ff641bbdc8e6a7d59e8498099ee5232" "20261026225226.649":
+  entity generadorinmediato at 1( 0) + 0 on 59;
+  architecture combinacional of generadorinmediato at 12( 267) + 0 on 60;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/src/muxsalto.vhd" "a3231d1dacf3476870c7f86bc0b08437c3316ecc" "20261026225226.654":
+  entity muxsalto at 1( 0) + 0 on 63;
+  architecture combinacional of muxsalto at 12( 262) + 0 on 64;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/sim/work/readback/moduloMemoriaFibonacci.vhd" "486bcb471e6b88135da8d2a86bcf639a376442f6" "20261026225226.660":
+  entity modulomemoriafibonacci at 1( 0) + 0 on 67;
+  architecture rom of modulomemoriafibonacci at 5( 198) + 0 on 68;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/compile/top.vhd" "d753eb5d27e032bbb6248ae129316a94a4076471" "20261026225226.667":
+  entity top at 4( 204) + 0 on 71;
+  architecture top of top at 13( 345) + 0 on 72;
+file / "/home/kingpan/UTM/5to/Arq. Computadores/PROCESSOR/Mi equipo/processor/sim/tb_top.vhd" "957e4b24f4ba296dfc0b56826de662005113f5f7" "20261026225226.667":
+  entity tb_top at 1( 0) + 0 on 73;
+  architecture pruebas of tb_top at 8( 141) + 0 on 74;

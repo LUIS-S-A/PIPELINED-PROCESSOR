@@ -1,0 +1,9 @@
+ContadorPrograma ENTITY
+LogicaSalto ENTITY
+MemoriaPrograma ENTITY
+Mux32 ENTITY
+MemoriaDatos ENTITY
+GeneradorInmediato ENTITY
+Control ENTITY
+BancoDeRegistros ENTITY
+ALU ENTITY

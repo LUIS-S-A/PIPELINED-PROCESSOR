@@ -1,0 +1,4 @@
+MESSAGE "File: C:\My_Designs\PROCESSOR_v3\processor\src\mux5.vhd" 
+MESSAGE "Compile Entity "Mux5"" 
+MESSAGE "Compile Architecture "Combinacional" of Entity "Mux4"" 
+SUCCESS "Compile success 0 Errors 0 Warnings  Analysis time :  0.0 [s]" 

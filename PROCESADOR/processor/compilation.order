@@ -1,0 +1,15 @@
+.\src\bancoderegistros.vhd
+.\src\alu.vhd
+.\src\control.vhd
+.\src\mux32.vhd
+.\src\mux5.vhd
+.\src\concatenador.vhd
+.\src\signExtension.vhd
+.\src\generadorinmediato.vhd
+.\src\memoriadatos.vhd
+.\src\contadorprograma.vhd
+.\src\muxsalto.vhd
+.\src\sumadorpc.vhd
+.\src\moduloMemoriaFibonacci.vhd
+.\src\moduloMemoriaCollatz.vhd
+.\src\top.bde

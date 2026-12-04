@@ -1,0 +1,116 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+
+<!----------------------------------------------------------------------------->
+<!--                          BEGIN HTML HEAD                                -->
+<!--                                                                         -->
+
+<HEAD>
+<TITLE>DRC Report File - main.bde</TITLE>
+<STYLE>
+.Err	{color:'#FF0000';cursor:hand;text-decoration:underline;}
+.Warn	{color:'#0000FF';cursor:hand;text-decoration:underline;}
+.Info	{color:'#000000';cursor:hand;text-decoration:underline;}
+.ErrH	{color:'#FF0000';cursor:hand;text-decoration:underline;}
+.WarnH	{color:'#0000FF';cursor:hand;text-decoration:underline;}
+.InfoH	{color:'#000000';cursor:hand;text-decoration:underline;}
+.Err1	{color:'#FF0000';}
+.Warn1	{color:'#0000FF';}
+.Info1	{color:'#000000';}
+</STYLE>
+</HEAD>
+<BODY BGCOLOR="white" TEXT="black" LINK="blue" VLINK="purple" BACKGROUND="C:\Program Files (x86)\Aldec\Active-HDL 6.2\\Flows\Res\default.bmp">
+<FONT FACE="Verdana" SIZE=2>
+
+<!--                                                                         -->
+<!--                             END HEADER                                  -->
+<!----------------------------------------------------------------------------->
+
+<!----------------------------------------------------------------------------->
+<!--                            BEGIN VBSCRIPT                               -->
+<!--                                                                         -->
+<SCRIPT LANGUAGE=JSCRIPT>
+	function RollOn() {
+		switch(window.event.srcElement.className) {
+			case 'Err':
+				window.event.srcElement.className = 'ErrH'; break;
+			case 'Warn':
+				window.event.srcElement.className = 'WarnH'; break;
+			case 'Info':
+				window.event.srcElement.className = 'InfoH'; break;
+		}
+	}
+	function RollOff() {
+		switch(window.event.srcElement.className) {
+			case 'ErrH':
+				window.event.srcElement.className = 'Err'; break;
+			case 'WarnH':
+				window.event.srcElement.className = 'Warn'; break;
+			case 'InfoH':
+				window.event.srcElement.className = 'Info'; break;
+		}
+	}
+	function OnError(sMsg,sUrl,sLine) {
+		return true;
+	}
+	
+	document.onmouseover = RollOn;
+	document.onmouseout = RollOff;
+	window.onerror = OnError;
+</SCRIPT>
+
+<SCRIPT LANGUAGE=VBSCRIPT>
+
+Function IID_IDispatch
+	IID_IDispatch = "{00020400-0000-0000-C000-000000000046}"
+End Function
+
+Function CLSID_Executor
+	CLSID_Executor = "Aldec.ExePlugIn.Generic.7"
+End Function
+
+
+Sub OpenPlugIn (progid, template, document, element, string)
+
+	Dim executor, command
+
+	Set executor = window.external.aldec.connector.OpenPlugIn(CLSID_Executor, IID_IDispatch)
+
+	command = "?Activate[<"+progid+">][<"+template+">][<"+document+">][<"+element+">][<"+string+">]"
+
+	executor.ExecuteCommand command, ""
+
+End Sub
+
+
+</SCRIPT>
+<!--                                                                         -->
+<!--                             END VBSCRIPT                                -->
+<!----------------------------------------------------------------------------->
+
+<H2>DRC Report File - main.bde</H2>
+Created on Sun Oct 25 15:09:33 2026
+
+<HR NOSHADE COLOR="#008080">
+<SPAN class=Info1>Checking&nbsp;file&nbsp;'c:\My_Designs\ProcesadorDeUnCicloConSaltos\InstruccionesTipoR_I_L_S_y_B\src\main.bde'.</SPAN><BR>
+<SPAN class=Info1>File&nbsp;loaded&nbsp;in&nbsp;0&nbsp;seconds.</SPAN><BR>
+<SPAN class=Warn onmouseup="OpenPlugIn('Aldec.BDE.7','0','c:\\My_Designs\\ProcesadorDeUnCicloConSaltos\\InstruccionesTipoR_I_L_S_y_B\\src\\main.bde','','-errorid=2225');">Unconnected&nbsp;input&nbsp;pins&nbsp;in&nbsp;'U9'.</SPAN><BR>
+<SPAN class=Warn onmouseup="OpenPlugIn('Aldec.BDE.7','0','c:\\My_Designs\\ProcesadorDeUnCicloConSaltos\\InstruccionesTipoR_I_L_S_y_B\\src\\main.bde','','-errorid=3381');">Unconnected&nbsp;input&nbsp;pins&nbsp;in&nbsp;'U19'.</SPAN><BR>
+<SPAN class=Warn onmouseup="OpenPlugIn('Aldec.BDE.7','0','c:\\My_Designs\\ProcesadorDeUnCicloConSaltos\\InstruccionesTipoR_I_L_S_y_B\\src\\main.bde','','-errorid=2225');">Unconnected&nbsp;output&nbsp;pins&nbsp;in&nbsp;'U9'.</SPAN><BR>
+<SPAN class=Warn onmouseup="OpenPlugIn('Aldec.BDE.7','0','c:\\My_Designs\\ProcesadorDeUnCicloConSaltos\\InstruccionesTipoR_I_L_S_y_B\\src\\main.bde','','-errorid=3381');">Unconnected&nbsp;output&nbsp;pins&nbsp;in&nbsp;'U19'.</SPAN><BR>
+<SPAN class=Warn onmouseup="OpenPlugIn('Aldec.BDE.7','0','c:\\My_Designs\\ProcesadorDeUnCicloConSaltos\\InstruccionesTipoR_I_L_S_y_B\\src\\main.bde','','-errorid=2799');">Net&nbsp;'INCREMENTO(18:0)'&nbsp;is&nbsp;without&nbsp;source.</SPAN><BR>
+<SPAN class=Warn onmouseup="OpenPlugIn('Aldec.BDE.7','0','c:\\My_Designs\\ProcesadorDeUnCicloConSaltos\\InstruccionesTipoR_I_L_S_y_B\\src\\main.bde','','-errorid=2777');">Net&nbsp;'INMEDIATO(18:0)'&nbsp;is&nbsp;without&nbsp;source.</SPAN><BR>
+<SPAN class=Warn onmouseup="OpenPlugIn('Aldec.BDE.7','0','c:\\My_Designs\\ProcesadorDeUnCicloConSaltos\\InstruccionesTipoR_I_L_S_y_B\\src\\main.bde','','-errorid=2828');">Net&nbsp;'PC_SIG(18:0)'&nbsp;is&nbsp;without&nbsp;source.</SPAN><BR>
+<SPAN class=Warn onmouseup="OpenPlugIn('Aldec.BDE.7','0','c:\\My_Designs\\ProcesadorDeUnCicloConSaltos\\InstruccionesTipoR_I_L_S_y_B\\src\\main.bde','','-errorid=2799');">Net&nbsp;'INCREMENTO(18:0)'&nbsp;is&nbsp;without&nbsp;load.</SPAN><BR>
+<SPAN class=Warn onmouseup="OpenPlugIn('Aldec.BDE.7','0','c:\\My_Designs\\ProcesadorDeUnCicloConSaltos\\InstruccionesTipoR_I_L_S_y_B\\src\\main.bde','','-errorid=2777');">Net&nbsp;'INMEDIATO(18:0)'&nbsp;is&nbsp;without&nbsp;load.</SPAN><BR>
+<SPAN class=Warn onmouseup="OpenPlugIn('Aldec.BDE.7','0','c:\\My_Designs\\ProcesadorDeUnCicloConSaltos\\InstruccionesTipoR_I_L_S_y_B\\src\\main.bde','','-errorid=2828');">Net&nbsp;'PC_SIG(18:0)'&nbsp;is&nbsp;without&nbsp;load.</SPAN><BR>
+<SPAN class=Warn onmouseup="OpenPlugIn('Aldec.BDE.7','0','c:\\My_Designs\\ProcesadorDeUnCicloConSaltos\\InstruccionesTipoR_I_L_S_y_B\\src\\main.bde','','-errorid=2799,2492,2778');">Different&nbsp;index&nbsp;ranges&nbsp;'INCREMENTO(31:0),&nbsp;U12.salida(12:0),&nbsp;U14.incremento(12:0)'&nbsp;in&nbsp;a&nbsp;bus&nbsp;node.</SPAN><BR>
+<SPAN class=Warn onmouseup="OpenPlugIn('Aldec.BDE.7','0','c:\\My_Designs\\ProcesadorDeUnCicloConSaltos\\InstruccionesTipoR_I_L_S_y_B\\src\\main.bde','','-errorid=2777,2492,2711');">Different&nbsp;index&nbsp;ranges&nbsp;'INMEDIATO(31:0),&nbsp;U12.desplazamiento(12:0),&nbsp;U13.inmediato(12:0)'&nbsp;in&nbsp;a&nbsp;bus&nbsp;node.</SPAN><BR>
+<SPAN class=Warn onmouseup="OpenPlugIn('Aldec.BDE.7','0','c:\\My_Designs\\ProcesadorDeUnCicloConSaltos\\InstruccionesTipoR_I_L_S_y_B\\src\\main.bde','','-errorid=2828,2471,2778');">Different&nbsp;index&nbsp;ranges&nbsp;'PC_SIG(31:0),&nbsp;U11.pc_siguiente(12:0),&nbsp;U14.pc_siguiente(12:0)'&nbsp;in&nbsp;a&nbsp;bus&nbsp;node.</SPAN><BR>
+<SPAN class=Info1>File&nbsp;checked&nbsp;in&nbsp;0&nbsp;seconds.</SPAN><BR>
+<SPAN class=Warn1>main.bde&nbsp;-&nbsp;0&nbsp;error(s),&nbsp;13&nbsp;warning(s)</SPAN><BR>
+</FONT>
+       
+        
+</BODY>
+</HTML>

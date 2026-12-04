@@ -1,0 +1,1 @@
+-w -s "c:\My_Designs\ProcesadorDeUnCicloConSaltos\library.cfg"  -j "c:\My_Designs\ProcesadorDeUnCicloConSaltos\InstruccionesTipoR_I_L_S_y_B\projlib.cfg"  -d "c:\My_Designs\ProcesadorDeUnCicloConSaltos\InstruccionesTipoR_I_L_S_y_B\compile\"  -work InstruccionesTipoR_I_L_S_y_B -dbg -e 100 "c:\My_Designs\ProcesadorDeUnCicloConSaltos\InstruccionesTipoR_I_L_S_y_B\compile\main.vhd" 

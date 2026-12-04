@@ -1,0 +1,76 @@
+[Project]
+Current Flow=Multivendor
+VCS=0
+version=1
+Current Config=compile
+
+[Configurations]
+compile=InstruccionesTipoR_I_L_S_y_B
+
+[Library]
+InstruccionesTipoR_I_L_S_y_B=.\InstruccionesTipoR_I_L_S_y_B.lib
+
+[$LibMap$]
+InstruccionesTipoR_I_L_S_y_B=.
+Active_lib=
+
+[Settings]
+FLOW_TYPE=HDL
+LANGUAGE=VHDL
+SYNTH_TOOL=<none>
+IMPL_TOOL=<none>
+FAMILY=
+FLOWTOOLS=ONLY_IMPL
+
+[IMPLEMENTATION]
+UCF=
+
+[HierarchyViewer]
+SortInfo=u
+HierarchyInformation=main|main|0 
+ShowHide=ShowTopLevel
+Selected=
+
+
+[Files]
+/BancoDeRegistros.vhd=-1
+/ALU.vhd=-1
+/Control.vhd=-1
+/main.bde=-1
+/MUX2a1.vhd=-1
+/ExtensorSigno.vhd=-1
+/MemoriaDatos.vhd=-1
+/MUXMemoria.vhd=-1
+/ConcatenadorInmediato.vhd=-1
+/MemoriaPrograma.vhd=-1
+/MUXInmediato5.vhd=-1
+/ContadorPrograma.vhd=-1
+/MUXSalto.vhd=-1
+/Ordenar_ExtSigno.vhd=-1
+/SumadorPC.vhd=-1
+/MemCollatz.vhd=-1
+/MemFibonacci30.vhd=-1
+/Waveform_Fibonacci_10.awf=-1
+
+[Files.Data]
+.\src\BancoDeRegistros.vhd=VHDL Source Code
+.\src\ALU.vhd=VHDL Source Code
+.\src\Control.vhd=VHDL Source Code
+.\src\main.bde=Block Diagram
+.\src\MUX2a1.vhd=VHDL Source Code
+.\src\ExtensorSigno.vhd=VHDL Source Code
+.\src\MemoriaDatos.vhd=VHDL Source Code
+.\src\MUXMemoria.vhd=VHDL Source Code
+.\src\ConcatenadorInmediato.vhd=VHDL Source Code
+.\src\MemoriaPrograma.vhd=VHDL Source Code
+.\src\MUXInmediato5.vhd=VHDL Source Code
+.\src\ContadorPrograma.vhd=VHDL Source Code
+.\src\MUXSalto.vhd=VHDL Source Code
+.\src\Ordenar_ExtSigno.vhd=VHDL Source Code
+.\src\SumadorPC.vhd=VHDL Source Code
+.\src\MemCollatz.vhd=VHDL Source Code
+.\src\MemFibonacci30.vhd=VHDL Source Code
+.\src\Waveform_Fibonacci_10.awf=Waveform File
+
+[file_out:/main.bde]
+/\compile\main.vhd=-1

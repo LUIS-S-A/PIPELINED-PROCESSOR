@@ -1,0 +1,12 @@
+[Version]
+Version=6.2
+[Designs]
+instruccionestipor_i_l_s_y_b=.\InstruccionesTipoR_I_L_S_y_B\InstruccionesTipoR_I_L_S_y_B.adf
+[Browser]
+sort=order
+mode=none
+[Order]
+order=1
+macro=
+[Expand]
+instruccionestipor_i_l_s_y_b=1

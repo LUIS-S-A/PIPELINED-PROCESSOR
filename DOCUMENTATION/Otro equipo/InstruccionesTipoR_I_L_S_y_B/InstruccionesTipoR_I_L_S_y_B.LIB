@@ -1,0 +1,208 @@
+[alu]
+A/behavioral=A/Behavioral 21|./src/ALU.vhd|14|1*208163
+B/behavioral=3*42247
+H/behavioral=0*350162
+R=./src/ALU.vhd|5
+S/alu=S/ALU 40|0|2*3071
+V=0*10936
+
+[bancoderegistros]
+A/bancoderegistros=A/BancoDeRegistros 21|./src/BancoDeRegistros.vhd|27|1*0
+B/bancoderegistros=3*0
+H/bancoderegistros=0*597
+R=./src/BancoDeRegistros.vhd|5
+S/bancoderegistros=S/BancoDeRegistros 40|0|2*0
+V=0*4957
+
+[concatenadorinmediato]
+A/behavioral=A/Behavioral 21|./src/ConcatenadorInmediato.vhd|12|1*18614
+B/behavioral=3*24942
+H/behavioral=0*35081
+R=./src/ConcatenadorInmediato.vhd|4
+S/concatenadorinmediato=S/ConcatenadorInmediato 40|0|2*15851
+V=0*36309
+
+[contadorprograma]
+A/behavioral=A/Behavioral 21|./src/ContadorPrograma.vhd|13|1*168606
+B/behavioral=3*38338
+H/behavioral=0*291599
+R=./src/ContadorPrograma.vhd|4
+S/contadorprograma=S/ContadorPrograma 40|0|2*32170
+V=0*293445
+
+[controladortipor]
+A/behavioral=A/Behavioral 21|./src/Control.vhd|20|1*6824
+B/behavioral=3*7498
+H/behavioral=0*13593
+R=./src/Control.vhd|4
+S/controladortipor=S/ControladorTipoR 40|0|2*4823
+V=0*17720
+
+[extensorsigno]
+A/behavioral=A/Behavioral 21|./src/ExtensorSigno.vhd|11|1*12126
+B/behavioral=3*21654
+H/behavioral=0*23901
+R=./src/ExtensorSigno.vhd|4
+S/extensorsigno=S/ExtensorSigno 40|0|2*10631
+V=0*24927
+
+[main]
+A/main=24|.\src\main.bde|10000|1*240611
+B/main=3*47597
+H/main=0*401306
+R=./compile/main.vhd|25
+V=0*107674
+
+[memcollatz]
+A/behavioral=A/Behavioral 21|./src/MemCollatz.vhd|16|1*202422
+B/behavioral=3*41133
+H/behavioral=0*345268
+R=./src/MemCollatz.vhd|9
+S/memcollatz=S/MemCollatz 40|0|2*34178
+V=0*349096
+
+[memfibonacci30]
+A/behavioral=A/Behavioral 21|./src/MemFibonacci30.vhd|16|1*197126
+B/behavioral=3*40632
+H/behavioral=0*340187
+R=./src/MemFibonacci30.vhd|9
+S/memfibonacci30=S/MemFibonacci30 40|0|2*35263
+V=0*343833
+
+[memoriadatos]
+A/behavioral=A/Behavioral 21|./src/MemoriaDatos.vhd|16|1*13882
+B/behavioral=3*22375
+H/behavioral=0*26485
+R=./src/MemoriaDatos.vhd|5
+S/memoriadatos=S/MemoriaDatos 40|0|2*11714
+V=0*29547
+
+[memoriaprograma]
+A/behavioral=A/Behavioral 21|./src/MemoriaPrograma.vhd|15|1*107491
+B/behavioral=3*33837
+H/behavioral=0*192180
+R=./src/MemoriaPrograma.vhd|8
+S/memoriaprograma=S/MemoriaPrograma 40|0|2*17290
+V=0*41953
+
+[mux2a1]
+A/behavioral=A/Behavioral 21|./src/MUX2a1.vhd|13|1*10515
+B/behavioral=3*21165
+H/behavioral=0*20781
+R=./src/MUX2a1.vhd|4
+S/mux2a1=S/MUX2a1 40|0|2*8889
+V=0*21918
+
+[muxinmediato5]
+A/behavioral=A/Behavioral 21|./src/MUXInmediato5.vhd|13|1*25519
+B/behavioral=3*26340
+H/behavioral=0*43453
+R=./src/MUXInmediato5.vhd|4
+S/muxinmediato5=S/MUXInmediato5 40|0|2*18380
+V=0*44657
+
+[muxmemoria]
+A/behavioral=A/Behavioral 21|./src/MUXMemoria.vhd|13|1*16988
+B/behavioral=3*24453
+H/behavioral=0*31790
+R=./src/MUXMemoria.vhd|4
+S/muxmemoria=S/MUXMemoria 40|0|2*14097
+V=0*32988
+
+[muxsalto]
+A/behavioral=A/Behavioral 21|./src/MUXSalto.vhd|12|1*114657
+B/behavioral=3*36136
+H/behavioral=0*198785
+R=./src/MUXSalto.vhd|4
+S/muxsalto=S/MUXSalto 40|0|2*28881
+V=0*199794
+
+[ordenar_extensionsigno]
+B/behavioral=3*28400
+H/behavioral=0*55506
+R=./src/Ordenar_ExtensionSigno.vhd|4
+S/ordenar_extensionsigno=S/Ordenar_ExtensionSigno 40|0|2*23254
+V=0*56883
+
+[ordenar_extsigno]
+A/behavioral=A/Behavioral 21|./src/Ordenar_ExtSigno.vhd|12|1*112806
+B/behavioral=3*34662
+H/behavioral=0*195625
+R=./src/Ordenar_ExtSigno.vhd|4
+S/ordenar_extsigno=S/Ordenar_ExtSigno 40|0|2*27216
+V=0*196876
+
+[sumadorpc]
+A/behavioral=A/Behavioral 21|./src/SumadorPC.vhd|13|1*166971
+B/behavioral=3*37777
+H/behavioral=0*288438
+R=./src/SumadorPC.vhd|5
+S/sumadorpc=S/SumadorPC 40|0|2*30508
+V=0*289628
+
+[~A]
+./compile/main.vhd~main=60|0*64905*65098
+./compile/main.vhd~mainmain=60|0*437681*450912
+./src/ALU.vhd~ALU=60|0*8181*8524
+./src/ALU.vhd~BehavioralALU=60|0*350257*351566
+./src/BancoDeRegistros.vhd~BancoDeRegistros=60|0*0*514
+./src/BancoDeRegistros.vhd~BancoDeRegistrosBancoDeRegistros=60|0*2813*3533
+./src/ConcatenadorInmediato.vhd~BehavioralConcatenadorInmediato=60|0*35176*35392
+./src/ConcatenadorInmediato.vhd~ConcatenadorInmediato=60|0*34633*34988
+./src/ContadorPrograma.vhd~BehavioralContadorPrograma=60|0*292260*292630
+./src/ContadorPrograma.vhd~ContadorPrograma=60|0*291181*291516
+./src/Control.vhd~BehavioralControladorTipoR=60|0*13689*16346
+./src/Control.vhd~ControladorTipoR=60|0*12967*13519
+./src/ExtensorSigno.vhd~BehavioralExtensorSigno=60|0*23996*24232
+./src/ExtensorSigno.vhd~ExtensorSigno=60|0*23555*23824
+./src/MUX2a1.vhd~BehavioralMUX2a1=60|0*20876*21056
+./src/MUX2a1.vhd~MUX2a1=60|0*20401*20718
+./src/MUXInmediato5.vhd~BehavioralMUXInmediato5=60|0*43548*43751
+./src/MUXInmediato5.vhd~MUXInmediato5=60|0*43029*43376
+./src/MUXMemoria.vhd~BehavioralMUXMemoria=60|0*31885*32084
+./src/MUXMemoria.vhd~MUXMemoria=60|0*31379*31719
+./src/MUXSalto.vhd~BehavioralMUXSalto=60|0*198880*199077
+./src/MUXSalto.vhd~MUXSalto=60|0*198439*198718
+./src/MemCollatz.vhd~BehavioralMemCollatz=60|0*347551*348387
+./src/MemCollatz.vhd~MemCollatz=60|0*344907*345197
+./src/MemFibonacci30.vhd~BehavioralMemFibonacci30=60|0*342397*343096
+./src/MemFibonacci30.vhd~MemFibonacci30=60|0*339802*340108
+./src/MemoriaDatos.vhd~BehavioralMemoriaDatos=60|0*27826*28540
+./src/MemoriaDatos.vhd~MemoriaDatos=60|0*25999*26410
+./src/MemoriaPrograma.vhd~BehavioralMemoriaPrograma=60|0*194326*195116
+./src/MemoriaPrograma.vhd~MemoriaPrograma=60|0*37882*38192
+./src/Ordenar_ExtSigno.vhd~BehavioralOrdenar_ExtSigno=60|0*195720*195994
+./src/Ordenar_ExtSigno.vhd~Ordenar_ExtSigno=60|0*195207*195542
+./src/Ordenar_ExtensionSigno.vhd~BehavioralOrdenar_ExtensionSigno=60|0*55601*55959
+./src/Ordenar_ExtensionSigno.vhd~Ordenar_ExtensionSigno=60|0*55052*55411
+./src/SumadorPC.vhd~BehavioralSumadorPC=60|0*288533*288762
+./src/SumadorPC.vhd~SumadorPC=60|0*288032*288369
+ModifyID=296
+Version=73
+
+[~MFT]
+0=277|0InstruccionesTipoR_I_L_S_y_B.mgf|450912|327972
+1=39|1InstruccionesTipoR_I_L_S_y_B.mgf|240611|15758
+2=24|2InstruccionesTipoR_I_L_S_y_B.mgf|35263|5990
+3=45|3InstruccionesTipoR_I_L_S_y_B.mgf|47597|13733
+
+[~U]
+alu=ALU 11|0*10052|0*10275|3
+bancoderegistros=BancoDeRegistros 11|0*3632|0*3985|3
+concatenadorinmediato=ConcatenadorInmediato 11|0*35495|0*35749|3
+contadorprograma=11|0*292723|0*292968|3
+controladortipor=ControladorTipoR 11|0*16430|0*16869|3
+extensorsigno=ExtensorSigno 11|0*24319|0*24507|3
+main=11|0*107333|0*107462
+memcollatz=MemCollatz 11|0*348468|0*348652|3
+memfibonacci30=MemFibonacci30 11|0*343185|0*343381|3
+memoriadatos=MemoriaDatos 11|0*28625|0*28909|3
+memoriaprograma=MemoriaPrograma 11|0*41300|0*41499|3
+mux2a1=MUX2a1 11|0*21129|0*21359|3
+muxinmediato5=MUXInmediato5 11|0*43838|0*44088|3
+muxmemoria=MUXMemoria 11|0*32165|0*32414|3
+muxsalto=11|0*199154|0*199354|3
+ordenar_extensionsigno=11|0*56064|0*56321|3
+ordenar_extsigno=11|0*196087|0*196326|3
+sumadorpc=11|0*288841|0*289063|3
+

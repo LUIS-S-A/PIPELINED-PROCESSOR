@@ -1,0 +1,25 @@
+acom $DSN/src/concatenador.vhd
+# Compile...
+# File: C:\My_Designs\PROCESSOR_v3\processor\src\concatenador.vhd
+# Compile Entity "Concatenador"
+# Error: COMP96_0019: concatenador.vhd : (14, 2): Keyword "end" expected.
+# Error: COMP96_0015: concatenador.vhd : (14, 2): ';' expected.
+# Error: COMP96_0016: concatenador.vhd : (14, 3): Design unit declaration expected.
+# Compile Entity "Concatenador"
+# Error: COMP96_0019: concatenador.vhd : (16, 24): Keyword "is" expected.
+# Error: COMP96_0019: concatenador.vhd : (16, 24): Keyword "end" expected.
+# Compile Architecture "Combinacional" of Entity "Concatenador"
+# Error: COMP96_0056: concatenador.vhd : (18, 1): Cannot find referenced entity declaration "Concatenador".
+# Compile failure 6 Errors 0 Warnings  Analysis time :  0.0 [s]
+acom $DSN/src/concatenador.vhd
+# Compile...
+# File: C:\My_Designs\PROCESSOR_v3\processor\src\concatenador.vhd
+# Compile Entity "Concatenador"
+# Compile Architecture "Combinacional" of Entity "Concatenador"
+# Compile success 0 Errors 0 Warnings  Analysis time :  0.1 [s]
+acom $DSN/src/mux5.vhd
+# Compile...
+# File: C:\My_Designs\PROCESSOR_v3\processor\src\mux5.vhd
+# Compile Entity "Mux5"
+# Compile Architecture "Combinacional" of Entity "Mux4"
+# Compile success 0 Errors 0 Warnings  Analysis time :  0.0 [s]

@@ -1,0 +1,1 @@
+-w -s "C:\My_Designs\PROCESSOR_v3\library.cfg"  -j "C:\My_Designs\PROCESSOR_v3\processor\projlib.cfg"  -d "C:\My_Designs\PROCESSOR_v3\processor\compile\"  -work processor -dbg -e 100 "C:\My_Designs\PROCESSOR_v3\processor\src\mux5.vhd" 
