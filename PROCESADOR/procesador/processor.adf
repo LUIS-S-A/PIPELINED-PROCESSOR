@@ -1,0 +1,102 @@
+[Project]
+Current Flow=Multivendor
+VCS=0
+version=1
+Current Config=compile
+
+[Configurations]
+compile=processor
+
+[Library]
+processor=.\processor.lib
+
+[$LibMap$]
+processor=.
+Active_lib=
+
+[Settings]
+FLOW_TYPE=HDL
+LANGUAGE=VHDL
+SYNTH_TOOL=<none>
+IMPL_TOOL=<none>
+FAMILY=
+FLOWTOOLS=ONLY_IMPL
+HESPrepare=0
+
+[IMPLEMENTATION]
+UCF=
+
+[HierarchyViewer]
+SortInfo=u
+HierarchyInformation=ProcesadorSegmentado|Estructural|0
+ShowHide=ShowTopLevel
+Selected=
+
+[Files]
+/ALU.vhd=-1
+/BancoDeRegistros.vhd=-1
+/Control.vhd=-1
+/Mux32.vhd=-1
+/SelectorInmediato.vhd=-1
+/ConcatenadorInmediato.vhd=-1
+/ExtensorSigno.vhd=-1
+/ContadorPrograma.vhd=-1
+/GeneradorDesplazamientoSalto.vhd=-1
+/MemoriaDatos.vhd=-1
+/SelectorIncrementoPC.vhd=-1
+/SumadorPC.vhd=-1
+/MemoriaFibonacci.vhd=-1
+/MemoriaCollatz.vhd=-1
+/MemoriaPrograma.vhd=-1
+/RegistrosSegmentacion.vhd=-1
+/UnidadReenvio.vhd=-1
+/DeteccionRiesgos.vhd=-1
+/ControlFlujo.vhd=-1
+/ProcesadorSegmentado.bde=-1
+/ProcesadorSegmentado.vhd=-1
+/BancoPruebasUnidades.vhd=-1
+/BancoPruebasProcesador.vhd=-1
+/BancoPruebasMemoriaPrograma.vhd=-1
+/verificar.py=-1
+/PruebasSegmentacion.py=-1
+/GenerarEsquema.py=-1
+/seleccionar_programa.py=-1
+/convertir_bin_a_hex.py=-1
+/Demo42.hex=-1
+/Demo84.hex=-1
+
+[Files.Data]
+.\fuentes\ALU.vhd=VHDL Source Code
+.\fuentes\BancoDeRegistros.vhd=VHDL Source Code
+.\fuentes\Control.vhd=VHDL Source Code
+.\fuentes\Mux32.vhd=VHDL Source Code
+.\fuentes\SelectorInmediato.vhd=VHDL Source Code
+.\fuentes\ConcatenadorInmediato.vhd=VHDL Source Code
+.\fuentes\ExtensorSigno.vhd=VHDL Source Code
+.\fuentes\ContadorPrograma.vhd=VHDL Source Code
+.\fuentes\GeneradorDesplazamientoSalto.vhd=VHDL Source Code
+.\fuentes\MemoriaDatos.vhd=VHDL Source Code
+.\fuentes\SelectorIncrementoPC.vhd=VHDL Source Code
+.\fuentes\SumadorPC.vhd=VHDL Source Code
+.\fuentes\MemoriaFibonacci.vhd=VHDL Source Code
+.\fuentes\MemoriaCollatz.vhd=VHDL Source Code
+.\fuentes\MemoriaPrograma.vhd=VHDL Source Code
+.\fuentes\RegistrosSegmentacion.vhd=VHDL Source Code
+.\fuentes\UnidadReenvio.vhd=VHDL Source Code
+.\fuentes\DeteccionRiesgos.vhd=VHDL Source Code
+.\fuentes\ControlFlujo.vhd=VHDL Source Code
+.\fuentes\ProcesadorSegmentado.bde=Block Diagram
+.\compile\ProcesadorSegmentado.vhd=VHDL Source Code
+.\simulacion\BancoPruebasUnidades.vhd=VHDL Source Code
+.\simulacion\BancoPruebasProcesador.vhd=VHDL Source Code
+.\simulacion\BancoPruebasMemoriaPrograma.vhd=VHDL Source Code
+.\simulacion\verificar.py=External File
+.\simulacion\PruebasSegmentacion.py=External File
+.\simulacion\GenerarEsquema.py=External File
+.\simulacion\seleccionar_programa.py=External File
+.\simulacion\convertir_bin_a_hex.py=External File
+.\simulacion\programas\Demo42.hex=External File
+.\simulacion\programas\Demo84.hex=External File
+
+[file_out:/ProcesadorSegmentado.bde]
+/\compile\ProcesadorSegmentado.vhd=-1
