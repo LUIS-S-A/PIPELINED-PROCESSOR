@@ -1,7 +1,7 @@
 [Version]
 Version=6.2
 [Designs]
-processor=.\processor\processor.adf
+processor=.\procesador\processor.adf
 [Browser]
 sort=order
 mode=none

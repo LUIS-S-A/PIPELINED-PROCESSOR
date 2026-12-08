@@ -1,0 +1,21 @@
+# Carpetas de simulación y compilación (Aldec / GHDL)
+**/work/
+**/sim/work/
+*.cf
+*.vcd
+*.ghw
+*.asdb
+*.awc
+*.mgf
+*.lib
+*.o
+*.exe
+
+# Binarios y carpetas de verificación
+**/.verification/
+**/usr/bin/
+
+# Archivos temporales y de sistema
+.DS_Store
+*.log
+*.tmp
