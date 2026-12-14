@@ -1,0 +1,23 @@
+$WAVE4TIMED
+$RESOLUTION 1000
+I 1 "e#9#std_logicc9 UX01ZWLH-"
+$IN 1 1 "uut/clk"
+$IN 5 1 "uut/reset"
+$S 9 1 "uut/pausa"
+I 2 "a#29#std_logic_vector(31 downto 0)1 ricd31 0 e#9#std_logicc9 UX01ZWLH-"
+$BUS S 141 2 32 5 0 c_if
+$SC 13-137/4
+$BUS S 270 2 32 7 0 ex
+$SC 142-266/4
+$BUS S 399 2 32 "uut/instruccion_if"
+$SC 271-395/4
+I 3 "a#28#std_logic_vector(3 downto 0)1 ricd3 0 e#9#std_logicc9 UX01ZWLH-"
+$BUS S +21 3 4 "uut/operacion_ex"
+$SC 400-+12/4
+I 4 "a#28#std_logic_vector(4 downto 0)1 ricd4 0 e#9#std_logicc9 UX01ZWLH-"
+$BUS S +25 4 5 "uut/rd_wb"
+$SC 417-+16/4
+I 5 "a#9#reg_array1 rict0 31 a#29#std_logic_vector(31 downto 0)1 ricd31 0 e#9#std_logicc9 UX01ZWLH-"
+$BUS S 4534 5 32 "uut/BancoRegistros/registers"
+$SC 438-4530/4
+$ENDTIME 5

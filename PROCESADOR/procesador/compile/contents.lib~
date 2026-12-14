@@ -1,6 +1,6 @@
-598
-~E 1 "./src/ProcesadorSegmentado.vhd" 5 procesadorsegmentado
-~A 1 "./src/ProcesadorSegmentado.vhd" 9 estructural
+849
+~E 1 "./compile/ProcesadorSegmentado.vhd" 25 procesadorsegmentado
+~A 1 "./compile/ProcesadorSegmentado.vhd" 33 estructural
 ~E 1 "./src/DeteccionRiesgos.vhd" 4 deteccionriesgos
 ~A 1 "./src/DeteccionRiesgos.vhd" 12 combinacional
 ~E 1 "./src/ConcatenadorInmediato.vhd" 6 concatenadorinmediato

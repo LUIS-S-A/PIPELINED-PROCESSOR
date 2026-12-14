@@ -1,1 +1,1 @@
--w -s "d:\UTM\GITHUB\PIPELINED-PROCESSOR\PROCESADOR\library.cfg"  -j "d:\UTM\GITHUB\PIPELINED-PROCESSOR\PROCESADOR\procesador\projlib.cfg"  -d "d:\UTM\GITHUB\PIPELINED-PROCESSOR\PROCESADOR\procesador\compile\"  -work processor -dbg -e 100
+-w -s "d:\UTM\GITHUB\PIPELINED-PROCESSOR\PROCESADOR\library.cfg"  -j "d:\UTM\GITHUB\PIPELINED-PROCESSOR\PROCESADOR\procesador\projlib.cfg"  -d "d:\UTM\GITHUB\PIPELINED-PROCESSOR\PROCESADOR\procesador\compile\"  -work processor -dbg -e 100 "d:\UTM\GITHUB\PIPELINED-PROCESSOR\PROCESADOR\procesador\src\MemoriaFibonacci.vhd" 

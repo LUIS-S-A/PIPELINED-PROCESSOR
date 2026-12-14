@@ -32,6 +32,8 @@ HierarchyInformation=alu|combinacional|0
 ShowHide=ShowTopLevel
 Selected=
 
+[file_out:/ProcesadorSegmentado.bde]
+/\compile\ProcesadorSegmentado.vhd=-1
 
 [Files]
 /ALU.vhd=-1
@@ -99,5 +101,3 @@ Selected=
 .\src\Demo42.hex=External File
 .\src\Demo84.hex=External File
 
-[file_out:/ProcesadorSegmentado.bde]
-/\compile\ProcesadorSegmentado.vhd=-1
