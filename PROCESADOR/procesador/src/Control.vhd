@@ -57,7 +57,10 @@ begin
                         when "0000000101" => seleccion := "1010";
                         when "0100000101" => seleccion := "1011";
                         when "0000000110" => seleccion := "1100";
-                        when "0000000111" => seleccion := "1110";
+                        when "0000000111" => seleccion := "1110"; 
+						
+						when "0000001000" => seleccion := "0011"; -- MUL
+						
                         when others => null;
                     end case;
                     if seleccion /= "1111" then

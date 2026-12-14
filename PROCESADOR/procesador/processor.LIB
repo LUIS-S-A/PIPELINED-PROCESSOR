@@ -1,167 +1,251 @@
 [alu]
-A/combinacional=A/Combinacional 21|./src/alu.vhd|15|1*11284
-B/combinacional=3*10411
-H/combinacional=0*18794
-R=./src/alu.vhd|5
-S/alu=S/ALU 40|0|2*0
-V=0*21938
+A/combinacional=A/Combinacional 21|./src/ALU.vhd|15|1*311305
+B/combinacional=3*314118
+H/combinacional=0*290354
+R=./src/ALU.vhd|5
+V=0*3562
 
 [bancoderegistros]
-A/bancoderegistros=A/BancoDeRegistros 21|./src/bancoderegistros.vhd|18|1*0
-B/bancoderegistros=3*0
-H/bancoderegistros=0*597
-R=./src/bancoderegistros.vhd|5
-S/bancoderegistros=S/BancoDeRegistros 40|0|2*1788
-V=0*5401
+A/bancoderegistros=A/BancoDeRegistros 21|./src/BancoDeRegistros.vhd|18|1*315174
+B/bancoderegistros=3*322391
+H/bancoderegistros=0*292770
+R=./src/BancoDeRegistros.vhd|5
+V=0*13391
 
-[concatenador]
-A/combinacional=A/Combinacional 21|./src/concatenador.vhd|18|1*37533
-B/combinacional=3*62611
-H/combinacional=0*62993
-R=./src/concatenador.vhd|6
-V=0*64147
+[bancopruebasprocesador]
+A/pruebas=21|./src/BancoPruebasProcesador.vhd|9|1*417418
+B/pruebas=3*411594
+H/pruebas=0*358172
+R=./src/BancoPruebasProcesador.vhd|4
+V=0*284871
+
+[concatenadorinmediato]
+A/combinacional=A/Combinacional 21|./src/ConcatenadorInmediato.vhd|18|1*326884
+B/combinacional=3*340781
+H/combinacional=0*299911
+R=./src/ConcatenadorInmediato.vhd|6
+V=0*31399
 
 [contadorprograma]
-A/secuencial=A/Secuencial 21|./src/contadorprograma.vhd|13|1*7402
-B/secuencial=3*7253
-H/secuencial=0*13150
-R=./src/contadorprograma.vhd|5
-S/contadorprograma=S/ContadorPrograma 40|0|2*4878
-V=0*15397
+A/secuencial=A/Secuencial 21|./src/ContadorPrograma.vhd|13|1*329788
+B/secuencial=3*341990
+H/secuencial=0*300727
+R=./src/ContadorPrograma.vhd|4
+V=0*37816
 
 [control]
-A/combinacional=A/Combinacional 21|./src/control.vhd|23|1*26544
-B/combinacional=3*48608
-H/combinacional=0*42209
-R=./src/control.vhd|4
-S/control=S/Control 40|0|2*6916
-V=0*46036
+A/combinacional=A/Combinacional 21|./src/Control.vhd|25|1*319341
+B/combinacional=3*326931
+H/combinacional=0*296424
+R=./src/Control.vhd|4
+V=0*21391
+
+[controlflujo]
+A/combinacional=A/Combinacional 21|./src/ControlFlujo.vhd|16|1*392203
+B/combinacional=3*407721
+H/combinacional=0*333913
+R=./src/ControlFlujo.vhd|4
+V=0*142992
+
+[deteccionriesgos]
+A/combinacional=A/Combinacional 21|./src/DeteccionRiesgos.vhd|12|1*390210
+B/combinacional=3*406568
+H/combinacional=0*333336
+R=./src/DeteccionRiesgos.vhd|4
+V=0*136312
 
 [extensorsigno]
-R=./src/sign_extension.vhd|5
-V=0*52380
+A/behavioral=A/Behavioral 21|./src/ExtensorSigno.vhd|14|1*328481
+B/behavioral=3*341357
+H/behavioral=0*300341
+R=./src/ExtensorSigno.vhd|5
+V=0*34309
 
-[generadorinmediato]
-A/combinacional=A/Combinacional 21|./src/generadorinmediato.vhd|14|1*4077
-B/combinacional=3*3916
-H/combinacional=0*9115
-R=./src/generadorinmediato.vhd|5
-S/generadorinmediato=S/GeneradorInmediato 40|0|2*11611
-V=0*11054
+[generadordesplazamientosalto]
+A/combinacional=A/Combinacional 21|./src/GeneradorDesplazamientoSalto.vhd|12|1*332089
+B/combinacional=3*343540
+H/combinacional=0*301955
+R=./src/GeneradorDesplazamientoSalto.vhd|5
+V=0*40964
 
-[logicasalto]
-A/combinacional=A/Combinacional 21|./src/logicasalto.vhd|11|1*10156
-B/combinacional=3*9919
-H/combinacional=0*17061
-R=./src/logicasalto.vhd|4
-S/logicasalto=S/LogicaSalto 40|0|2*13375
-V=0*17927
+[memoriacollatz]
+A/rom=A/ROM 21|./src/MemoriaCollatz.vhd|14|1*353805
+B/rom=3*361096
+H/rom=0*314344
+R=./src/MemoriaCollatz.vhd|7
+V=0*68634
 
 [memoriadatos]
-A/memoria=A/Memoria 21|./src/memoriadatos.vhd|15|1*20096
-B/memoria=3*36844
-H/memoria=0*33014
-R=./src/memoriadatos.vhd|5
-S/memoriadatos=S/MemoriaDatos 40|0|2*15045
-V=0*39571
+A/memoria=A/Memoria 21|./src/MemoriaDatos.vhd|15|1*334022
+B/memoria=3*345281
+H/memoria=0*302556
+R=./src/MemoriaDatos.vhd|5
+V=0*49101
+
+[memoriafibonacci]
+A/rom=A/ROM 21|./src/MemoriaFibonacci.vhd|14|1*343576
+B/rom=3*358161
+H/rom=0*308998
+R=./src/MemoriaFibonacci.vhd|7
+V=0*62881
 
 [memoriaprograma]
-A/rom=A/ROM 21|./src/memoriaprograma.vhd|17|1*14790
-B/rom=3*18180
-H/rom=0*24457
-R=./src/memoriaprograma.vhd|6
-S/memoriaprograma=S/MemoriaPrograma 40|0|2*17747
-V=0*31155
-
-[mux]
-B/combinacional=3*62083
-H/combinacional=0*62257
-R=./src/mux.vhd|4
-S/mux=S/Mux 40|0|2*25600
-V=0*61824
+A/rom=A/ROM 21|./src/MemoriaPrograma.vhd|19|1*360144
+B/rom=3*364031
+H/rom=0*318010
+R=./src/MemoriaPrograma.vhd|6
+V=0*80766
 
 [mux32]
-A/combinacional=A/Combinacional 21|./src/mux32.vhd|12|1*30782
-B/combinacional=3*60346
-H/combinacional=0*49211
-R=./src/mux32.vhd|4
-S/mux32=S/Mux32 40|0|2*18823
-V=0*50209
+A/combinacional=A/Combinacional 21|./src/Mux32.vhd|12|1*323811
+B/combinacional=3*339677
+H/combinacional=0*299135
+R=./src/Mux32.vhd|4
+V=0*25750
 
-[mux4]
-A/combinacional=A/Combinacional 21|./src/mux5.vhd|12|1*39112
-B/combinacional=3*63187
-H/combinacional=0*67854
-R=./src/mux4.vhd|4
-S/mux4=S/Mux4 40|0|2*23888
-V=0*59948
+[procesadorsegmentado]
+A/estructural=A/Estructural 21|./src/ProcesadorSegmentado.vhd|9|1*397869
+H/estructural=0*336569
+R=./src/ProcesadorSegmentado.vhd|5
+V=0*260712
 
-[mux5]
-R=./src/mux5.vhd|4
-S/mux5=S/Mux5 40|0|2*27245
-V=0*66640
+[registroexmem]
+A/secuencial=A/Secuencial 21|./src/RegistrosSegmentacion.vhd|189|1*379397
+B/secuencial=3*399115
+H/secuencial=0*330189
+R=./src/RegistrosSegmentacion.vhd|165
+V=0*115957
 
-[signextension]
-A/behavioral=A/Behavioral 21|./src/signExtension.vhd|14|1*33644
-B/behavioral=3*60898
-H/behavioral=0*58271
-R=./src/signExtension.vhd|5
-S/signextension=S/signExtension 40|0|2*22752
-V=0*57199
+[registroidex]
+A/secuencial=A/Secuencial 21|./src/RegistrosSegmentacion.vhd|92|1*370583
+B/secuencial=3*392349
+H/secuencial=0*328177
+R=./src/RegistrosSegmentacion.vhd|47
+V=0*98694
+
+[registroifid]
+A/secuencial=A/Secuencial 21|./src/RegistrosSegmentacion.vhd|19|1*367489
+B/secuencial=3*390263
+H/secuencial=0*327394
+R=./src/RegistrosSegmentacion.vhd|4
+V=0*85816
+
+[registromemwb]
+A/secuencial=A/Secuencial 21|./src/RegistrosSegmentacion.vhd|238|1*383587
+B/secuencial=3*401729
+H/secuencial=0*331149
+R=./src/RegistrosSegmentacion.vhd|220
+V=0*124569
+
+[selectorincrementopc]
+A/combinacional=A/Combinacional 21|./src/SelectorIncrementoPC.vhd|12|1*340470
+B/combinacional=3*357045
+H/combinacional=0*308109
+R=./src/SelectorIncrementoPC.vhd|4
+V=0*52706
+
+[selectorinmediato]
+A/combinacional=A/Combinacional 21|./src/SelectorInmediato.vhd|12|1*325366
+B/combinacional=3*340229
+H/combinacional=0*299493
+R=./src/SelectorInmediato.vhd|4
+V=0*28469
+
+[sumadorpc]
+A/combinacional=A/Combinacional 21|./src/SumadorPC.vhd|12|1*342061
+B/combinacional=3*357585
+H/combinacional=0*308576
+R=./src/SumadorPC.vhd|5
+V=0*55366
+
+[unidadreenvio]
+A/combinacional=A/Combinacional 21|./src/UnidadReenvio.vhd|13|1*386893
+B/combinacional=3*403671
+H/combinacional=0*331934
+R=./src/UnidadReenvio.vhd|4
+V=0*131815
 
 [~A]
-./src/alu.vhd~ALU=60|0*18376*18737
-./src/alu.vhd~CombinacionalALU=60|0*19055*20950
-./src/bancoderegistros.vhd~BancoDeRegistros=60|0*0*514
-./src/bancoderegistros.vhd~BancoDeRegistrosBancoDeRegistros=60|0*2975*3981
-./src/concatenador.vhd~CombinacionalConcatenador=60|0*63094*63290
-./src/concatenador.vhd~Concatenador=60|0*62601*62918
-./src/contadorprograma.vhd~ContadorPrograma=60|0*12715*13067
-./src/contadorprograma.vhd~SecuencialContadorPrograma=60|0*13806*14528
-./src/control.vhd~CombinacionalControl=60|0*42311*44636
-./src/control.vhd~Control=60|0*41578*42144
-./src/generadorinmediato.vhd~CombinacionalGeneradorInmediato=60|0*9216*10064
-./src/generadorinmediato.vhd~GeneradorInmediato=60|0*8625*9028
-./src/logicasalto.vhd~CombinacionalLogicaSalto=60|0*17162*17363
-./src/logicasalto.vhd~LogicaSalto=60|0*16745*16988
-./src/memoriadatos.vhd~MemoriaDatos=60|0*32536*32939
-./src/memoriadatos.vhd~MemoriaMemoriaDatos=60|0*35841*38485
-./src/memoriaprograma.vhd~MemoriaPrograma=60|0*23969*24376
-./src/memoriaprograma.vhd~ROMMemoriaPrograma=60|0*26969*30263
-./src/mux.vhd~CombinacionalMux=60|0*62358*62531
-./src/mux.vhd~Mux=60|0*61162*61369
-./src/mux32.vhd~CombinacionalMux32=60|0*49312*49495
-./src/mux32.vhd~Mux32=60|0*48895*49150
-./src/mux4.vhd~CombinacionalMux4=60|0*59068*59248
-./src/mux4.vhd~Mux4=60|0*58657*58908
-./src/mux5.vhd~CombinacionalMux4=60|0*67955*68135
-./src/mux5.vhd~Mux5=60|0*65702*65953
-./src/signExtension.vhd~BehavioralsignExtension=60|0*58366*58570
-./src/signExtension.vhd~signExtension=60|0*55862*56129
-./src/sign_extension.vhd~ExtensorSigno=60|0*51429*51695
-ModifyID=155
+./compile/ProcesadorSegmentado.vhd~EstructuralProcesadorSegmentado=60|0*272597*282594
+./src/ALU.vhd~ALU=60|0*0*361
+./src/ALU.vhd~CombinacionalALU=60|0*290615*292700
+./src/BancoDeRegistros.vhd~BancoDeRegistros=60|0*7819*8333
+./src/BancoDeRegistros.vhd~BancoDeRegistrosBancoDeRegistros=60|0*295148*296325
+./src/BancoPruebasProcesador.vhd~BancoPruebasProcesador=60|0*282700*282988
+./src/BancoPruebasProcesador.vhd~pruebasBancoPruebasProcesador=60|0*358667*359356
+./src/ConcatenadorInmediato.vhd~CombinacionalConcatenadorInmediato=60|0*300012*300235
+./src/ConcatenadorInmediato.vhd~ConcatenadorInmediato=60|0*29709*30062
+./src/ContadorPrograma.vhd~ContadorPrograma=60|0*35381*35730
+./src/ContadorPrograma.vhd~SecuencialContadorPrograma=60|0*301383*301862
+./src/Control.vhd~CombinacionalControl=60|0*296526*299057
+./src/Control.vhd~Control=60|0*16615*17235
+./src/ControlFlujo.vhd~CombinacionalControlFlujo=60|0*335153*336481
+./src/ControlFlujo.vhd~ControlFlujo=60|0*137679*138326
+./src/DeteccionRiesgos.vhd~CombinacionalDeteccionRiesgos=60|0*333438*333817
+./src/DeteccionRiesgos.vhd~DeteccionRiesgos=60|0*134366*134716
+./src/ExtensorSigno.vhd~BehavioralExtensorSigno=60|0*300436*300640
+./src/ExtensorSigno.vhd~ExtensorSigno=60|0*32972*33239
+./src/GeneradorDesplazamientoSalto.vhd~CombinacionalGeneradorDesplazamientoSalto=60|0*302056*302436
+./src/GeneradorDesplazamientoSalto.vhd~GeneradorDesplazamientoSalto=60|0*39164*39532
+./src/MemoriaCollatz.vhd~MemoriaCollatz=60|0*63959*64258
+./src/MemoriaCollatz.vhd~ROMMemoriaCollatz=60|0*316774*317928
+./src/MemoriaDatos.vhd~MemoriaDatos=60|0*42066*42469
+./src/MemoriaDatos.vhd~MemoriaMemoriaDatos=60|0*305383*308027
+./src/MemoriaFibonacci.vhd~MemoriaFibonacci=60|0*56504*56811
+./src/MemoriaFibonacci.vhd~ROMMemoriaFibonacci=60|0*312669*314258
+./src/MemoriaPrograma.vhd~MemoriaPrograma=60|0*69708*70224
+./src/MemoriaPrograma.vhd~ROMMemoriaPrograma=60|0*322031*327310
+./src/Mux32.vhd~CombinacionalMux32=60|0*299236*299419
+./src/Mux32.vhd~Mux32=60|0*24436*24691
+./src/ProcesadorSegmentado.vhd~EstructuralProcesadorSegmentado=60|0*348077*358070
+./src/ProcesadorSegmentado.vhd~ProcesadorSegmentado=60|0*238322*238546
+./src/RegistrosSegmentacion.vhd~RegistroEXMEM=60|0*111453*112417
+./src/RegistrosSegmentacion.vhd~RegistroIDEX=60|0*89320*91234
+./src/RegistrosSegmentacion.vhd~RegistroIFID=60|0*82742*83351
+./src/RegistrosSegmentacion.vhd~RegistroMEMWB=60|0*121100*121825
+./src/RegistrosSegmentacion.vhd~SecuencialRegistroEXMEM=60|0*330285*331054
+./src/RegistrosSegmentacion.vhd~SecuencialRegistroIDEX=60|0*328273*330095
+./src/RegistrosSegmentacion.vhd~SecuencialRegistroIFID=60|0*327490*328083
+./src/RegistrosSegmentacion.vhd~SecuencialRegistroMEMWB=60|0*331245*331839
+./src/SelectorIncrementoPC.vhd~CombinacionalSelectorIncrementoPC=60|0*308210*308472
+./src/SelectorIncrementoPC.vhd~SelectorIncrementoPC=60|0*51108*51440
+./src/SelectorInmediato.vhd~CombinacionalSelectorInmediato=60|0*299594*299813
+./src/SelectorInmediato.vhd~SelectorInmediato=60|0*26970*27273
+./src/SumadorPC.vhd~CombinacionalSumadorPC=60|0*308677*308916
+./src/SumadorPC.vhd~SumadorPC=60|0*53882*54184
+./src/UnidadReenvio.vhd~CombinacionalUnidadReenvio=60|0*332202*333246
+./src/UnidadReenvio.vhd~UnidadReenvio=60|0*128352*128826
+ModifyID=598
 Version=73
 
 [~MFT]
-0=139|0processor.mgf|68135|2896
-1=19|1processor.mgf|39112|3889
-2=16|2processor.mgf|27245|2217
-3=18|3processor.mgf|63187|552
+0=621|0processor.mgf|359356|179687
+1=167|1processor.mgf|417418|311305
+3=160|3processor.mgf|411594|314118
 
 [~U]
-alu=ALU 11|0*21020|0*21260|3
-bancoderegistros=BancoDeRegistros 11|0*4080|0*4433|3
-concatenador=Concatenador 11|0*63378|0*63602
-contadorprograma=ContadorPrograma 11|0*14621|0*14883|3
-control=Control 11|0*44714|0*45161|3
-extensorsigno=ExtensorSigno 11|0*51773|0*51959
-generadorinmediato=GeneradorInmediato 11|0*10164|0*10440|3
-logicasalto=LogicaSalto 11|0*17449|0*17652|3
-memoriadatos=MemoriaDatos 11|0*38567|0*38908|3
-memoriaprograma=MemoriaPrograma 11|0*30347|0*30616|3
-mux=Mux 11|0*61426|0*61585|3
-mux32=Mux32 11|0*49569|0*49773|3
-mux4=Mux4 11|0*59320|0*59518|3
-mux5=Mux5 11|0*66012|0*66210|3
-signextension=11|0*56592|0*56778|3
+alu=ALU 11|0*2644|0*2884
+bancoderegistros=BancoDeRegistros 11|0*12070|0*12423
+bancopruebasprocesador=BancoPruebasProcesador 11|0*284369|0*284586
+concatenadorinmediato=ConcatenadorInmediato 11|0*30585|0*30836
+contadorprograma=ContadorPrograma 11|0*37041|0*37312
+control=Control 11|0*19965|0*20462
+controlflujo=ControlFlujo 11|0*141057|0*141856
+deteccionriesgos=DeteccionRiesgos 11|0*135376|0*135778
+extensorsigno=ExtensorSigno 11|0*33702|0*33888
+generadordesplazamientosalto=GeneradorDesplazamientoSalto 11|0*40240|0*40483
+memoriacollatz=MemoriaCollatz 11|0*68003|0*68191
+memoriadatos=MemoriaDatos 11|0*48097|0*48438
+memoriafibonacci=MemoriaFibonacci 11|0*62240|0*62434
+memoriaprograma=MemoriaPrograma 11|0*79689|0*80054
+mux32=Mux32 11|0*25110|0*25314
+procesadorsegmentado=ProcesadorSegmentado 11|0*260240|0*260444
+registroexmem=RegistroEXMEM 11|0*113462|0*114276
+registroidex=RegistroIDEX 11|0*93330|0*94934
+registroifid=RegistroIFID 11|0*84218|0*84714
+registromemwb=RegistroMEMWB 11|0*122695|0*123301
+selectorincrementopc=SelectorIncrementoPC 11|0*51998|0*52238
+selectorinmediato=SelectorInmediato 11|0*27776|0*28013
+sumadorpc=SumadorPC 11|0*54675|0*54897
+unidadreenvio=UnidadReenvio 11|0*130305|0*130931
 

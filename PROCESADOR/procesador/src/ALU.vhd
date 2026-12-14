@@ -25,11 +25,12 @@ architecture Combinacional of ALU is
 begin
 
     process(operando_a, operando_b, operacion)
-        variable desplazamiento : integer range 0 to 31;
+		variable desplazamiento : integer range 0 to 31;
+		variable producto : unsigned(63 downto 0);
     begin
         -- Solo los desplazamientos convierten los cinco bits de shamt.
         resultado <= (others => '0');
-
+       
         case operacion is
             when "0000" => -- ADD
                 resultado <= std_logic_vector(
@@ -87,8 +88,21 @@ begin
                 resultado <= operando_a or operando_b;
 
             when "1110" => -- AND
-                resultado <= operando_a and operando_b;
+				resultado <= operando_a and operando_b;	 
+			
+			when "0011" => -- MUL
+    
+				producto := unsigned(operando_a) *
+ unsigned(operando_b);
 
+    
+				resultado <= std_logic_vector(
+producto(31 downto 0)
+);
+			
+			 
+				
+				
             when others =>
                 null; -- Conserva el resultado predeterminado: cero.
         end case;

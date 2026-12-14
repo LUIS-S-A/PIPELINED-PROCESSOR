@@ -2,7 +2,7 @@ library ieee;
 use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
 
--- Programa de MemFibonacci30 de Otro equipo: guarda F(0)..F(29) en RAM.
+-- Programa generado por C2HDL (RISC-V): 32 palabra(s) de 32 bits.
 -- ROM combinacional de 256 palabras, direccionada por byte, sin archivos.
 entity MemoriaFibonacci is
     port (
@@ -14,20 +14,38 @@ end entity MemoriaFibonacci;
 architecture ROM of MemoriaFibonacci is
     type memoria_t is array (0 to 255) of std_logic_vector(31 downto 0);
     constant contenido : memoria_t := (
-         0 => x"00000513", -- addi x10,x0,0
-         1 => x"00100593", -- addi x11,x0,1
-         2 => x"01E00293", -- addi x5,x0,30
-         3 => x"00000393", -- addi x7,x0,0 (contador)
-         4 => x"00000413", -- addi x8,x0,0 (direccion RAM)
-         5 => x"00400493", -- addi x9,x0,4
-         6 => x"00A42023", -- sw x10,0(x8)
-         7 => x"00B50633", -- add x12,x10,x11
-         8 => x"00B00533", -- add x10,x0,x11
-         9 => x"00C005B3", -- add x11,x0,x12
-        10 => x"00940433", -- add x8,x8,x9
-        11 => x"00138393", -- addi x7,x7,1
-        12 => x"FE53C4E3", -- blt x7,x5,-24
-        13 => x"00000063", -- beq x0,x0,0 (PC=52)
+         0 => x"00800293", -- 0x00: addi x5, x0, 8
+         1 => x"00200313", -- 0x04: addi x6, x0, 2
+         2 => x"00600393", -- 0x08: addi x7, x0, 6
+         3 => x"00400E13", -- 0x0C: addi x28, x0, 4
+         4 => x"000E0E93", -- 0x10: addi x29, x28, 0
+         5 => x"00000F13", -- 0x14: addi x30, x0, 0
+         6 => x"005ED863", -- 0x18: bge x29, x5, else_1
+         7 => x"00028F13", -- 0x1C: addi x30, x5, 0
+         8 => x"000E0293", -- 0x20: addi x5, x28, 0
+         9 => x"000F0E13", -- 0x24: addi x28, x30, 0
+        10 => x"006E5863", -- 0x28: bge x28, x6, else_2
+        11 => x"00030F13", -- 0x2C: addi x30, x6, 0
+        12 => x"000E0313", -- 0x30: addi x6, x28, 0
+        13 => x"000F0E13", -- 0x34: addi x28, x30, 0
+        14 => x"007E5863", -- 0x38: bge x28, x7, else_3
+        15 => x"00038F13", -- 0x3C: addi x30, x7, 0
+        16 => x"000E0393", -- 0x40: addi x7, x28, 0
+        17 => x"000F0E13", -- 0x44: addi x28, x30, 0
+        18 => x"00535863", -- 0x48: bge x6, x5, else_4
+        19 => x"00028F13", -- 0x4C: addi x30, x5, 0
+        20 => x"00030293", -- 0x50: addi x5, x6, 0
+        21 => x"000F0313", -- 0x54: addi x6, x30, 0
+        22 => x"0063D863", -- 0x58: bge x7, x6, else_5
+        23 => x"00030F13", -- 0x5C: addi x30, x6, 0
+        24 => x"00038313", -- 0x60: addi x6, x7, 0
+        25 => x"000F0393", -- 0x64: addi x7, x30, 0
+        26 => x"00535863", -- 0x68: bge x6, x5, else_6
+        27 => x"00028F13", -- 0x6C: addi x30, x5, 0
+        28 => x"00030293", -- 0x70: addi x5, x6, 0
+        29 => x"000F0313", -- 0x74: addi x6, x30, 0
+        30 => x"00028513", -- 0x78: addi a0, x5, 0
+        31 => x"0000006F", -- 0x7C: jal x0, fin
         others => x"00000013"
     );
 
